@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.log
+*.h264
+
+# Never commit signing keys or local secrets
+*.jks
+*.keystore
+keystore.properties
+*.pfx
+*.pvk
+.env
