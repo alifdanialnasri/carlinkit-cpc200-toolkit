@@ -1,6 +1,6 @@
 # carlinkit-cpc200-toolkit
 
-Unofficial notes and tools for **Carlinkit CPC200** wireless CarPlay / Android Auto dongles
+Unofficial notes and tools for **Carlinkit CPC200** (tested on **CPC200-CCPA**) wireless CarPlay / Android Auto dongles
 (sold as AutoKit / AutoBox, USB ID `1314:1520` / `1314:1521`): how to drive one from your own
 software, get song info and turn-by-turn directions out of it, and find out why wireless
 CarPlay lags.
@@ -44,8 +44,8 @@ CarPlay lags.
 
 | Model | Wi-Fi name | Firmware | USB ID | Notes |
 |---|---|---|---|---|
-| CPC200-? | AutoKit-XXXX | 2025.10.15.1127CAY | 1314:1520 | CarPlay + Android Auto song info and directions; 5 GHz |
-| CPC200-? | AutoBox-XXXX | 2024.01.19.1541CAY | 1314:1521 | Android Auto song info only, no CarPlay song info or directions; 2.4 GHz; would not work on one Windows laptop |
+| CPC200-CCPA | AutoKit-XXXX | 2025.10.15.1127CAY | 1314:1520 | CarPlay + Android Auto song info and directions; 5 GHz |
+| CPC200-CCPA | AutoBox-XXXX | 2024.01.19.1541CAY | 1314:1521 | Android Auto song info only, no CarPlay song info or directions; 2.4 GHz; would not work on one Windows laptop |
 
 Phones: iPhone 16 (wireless CarPlay), Android phones on Android Auto.
 Head unit: 1024×600 Android 9 unit with a MediaTek MT8163.
